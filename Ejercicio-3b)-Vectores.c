@@ -5,7 +5,7 @@ int main() {
     int opcion, posicion;
 
     do {
-        printf("\n--- MENU ---\n");
+        printf("\nMENU\n");
         printf("1. Ver un dato del vector\n");
         printf("2. Salir\n");
         printf("Elija una opcion: ");
