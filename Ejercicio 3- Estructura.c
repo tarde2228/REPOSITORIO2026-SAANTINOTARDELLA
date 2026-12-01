@@ -1,15 +1,14 @@
 #include <stdio.h>
 
-typedef struct {
+struct paciente {
     int edad;
     char iniciales[10];
     char tipoSangre[5];
     float altura;
-} Paciente;
+} 
 
 int main() {
 
-    Paciente paciente;
     int opcion;
 
     printf("Ingrese la edad: ");
@@ -25,7 +24,6 @@ int main() {
     scanf("%f", &paciente.altura);
     
     do {
-        printf("\nMENU PACIENTE\n");
         printf("1. Mostrar edad\n");
         printf("2. Mostrar iniciales\n");
         printf("3. Mostrar tipo de sangre\n");
@@ -55,7 +53,6 @@ int main() {
                 break;
 
             case 5:
-                printf("\n DATOS DEL PACIENTE\n");
                 printf("Edad: %d\n", paciente.edad);
                 printf("Iniciales: %s\n", paciente.iniciales);
                 printf("Tipo de sangre: %s\n", paciente.tipoSangre);
@@ -69,8 +66,6 @@ int main() {
             default:
                 printf("ERROR: Opcion invalida.\n");
         }
-
-    } while(opcion != 6);
 
     return 0;
 }
