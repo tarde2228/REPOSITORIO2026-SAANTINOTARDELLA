@@ -5,11 +5,11 @@ struct paciente {
     char iniciales[10];
     char tipoSangre[5];
     float altura;
-} 
+};
 
 int main() {
-
     int opcion;
+    struct paciente paciente;
 
     printf("Ingrese la edad: ");
     scanf("%d", &paciente.edad);
@@ -22,9 +22,9 @@ int main() {
 
     printf("Ingrese la altura en metros: ");
     scanf("%f", &paciente.altura);
-    
+
     do {
-        printf("1. Mostrar edad\n");
+        printf("\n1. Mostrar edad\n");
         printf("2. Mostrar iniciales\n");
         printf("3. Mostrar tipo de sangre\n");
         printf("4. Mostrar altura\n");
@@ -34,8 +34,7 @@ int main() {
         printf("Seleccione una opcion: ");
         scanf("%d", &opcion);
 
-        switch(opcion) {
-
+        switch (opcion) {
             case 1:
                 printf("Edad: %d\n", paciente.edad);
                 break;
@@ -65,7 +64,9 @@ int main() {
 
             default:
                 printf("ERROR: Opcion invalida.\n");
+                break;
         }
+    } while (opcion != 6);
 
     return 0;
 }
